@@ -1,0 +1,9 @@
+{
+  "name": "filesure-search",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-reporter=spec tests/search.test.mjs tests/directory.test.mjs tests/spelling.test.mjs",
+    "audit:spelling": "node tests/audit-spelling.mjs"
+  }
+}

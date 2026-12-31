@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 240" fill="none">
+  <title>Mumbai waterfront, the Gateway of India and the Sea Link</title>
+  <style>
+    .night { display: none; }
+    /* The image inherits the page's active color scheme, including manual changes. */
+    @media (prefers-color-scheme: dark) {
+      .day { display: none; }
+      .night { display: inline; }
+      :root {
+        --horizon: #294c86;
+        --wall: #30568d;
+        --shadow: #193562;
+        --windows: #638dd0;
+        --tower-top: #4973ad;
+        --tower-base: #244576;
+        --structure: #618bd3;
+        --bridge: #80aaf0;
+        --gateway: #416aaa;
+        --stone: #24477d;
+        --outline: #95baff;
+        --trim: #648bcd;
+        --lights: #ffcf83;
+        --palms: #10284c;
+        --shrubs: #1d3864;
+        --sea: #142c53;
+        --reflection: #4b76b9;
+      }
+    }
+  </style>
+  <defs>
+    <radialGradient id="moonlight">
+      <stop stop-color="#bddbff" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#9fc4fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcc85"/><stop offset="1" stop-color="#ffeac9"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="white" stop-opacity="0"/><stop offset=".18" stop-color="white"/><stop offset=".92" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".23"/></linearGradient>
+    <mask id="fade"><rect width="840" height="240" fill="url(#edge)"/></mask>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="var(--tower-top, #a2c0fc)"/><stop offset="1" stop-color="var(--tower-base, #d2e3ff)"/></linearGradient>
+    <pattern id="panes" width="6" height="7" patternUnits="userSpaceOnUse"><rect width="3" height="4" fill="var(--windows, #789fe8)"/></pattern>
+    <pattern id="facade" width="18" height="28" patternUnits="userSpaceOnUse">
+      <rect width="18" height="28" fill="url(#panes)"/>
+      <path class="night" fill="#ffda98" d="M0 0h3v4H0zm12 7h3v4h-3zM6 21h3v4H6Z"/>
+    </pattern>
+    <pattern id="balcony" width="6" height="5" patternUnits="userSpaceOnUse"><rect width="6" height="2" fill="var(--windows, #7fa7ee)"/></pattern>
+    <pattern id="ribs" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="var(--windows, #6e99e4)" stroke-width="2.5"/></pattern>
+    <pattern id="stone" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h8M0 3h8M2 0v3m4 0v3" stroke="var(--stone, #648ad1)" stroke-width=".7" opacity=".5"/></pattern>
+    <pattern id="spires" width="6" height="8" patternUnits="userSpaceOnUse"><path d="M1 8V4L3 1l2 3v4" fill="var(--trim, #dbeaff)" stroke="var(--outline, #4f7bd0)" stroke-width="1"/></pattern>
+    <g id="highrise">
+      <path fill="var(--wall, #b0ccfc)" d="M0 140V2l24-4 10 6v136"/>
+      <path fill="var(--shadow, #84a8ec)" d="M24-2v142h10V4Z"/>
+      <path fill="url(#facade)" d="M2 7h21v133H2Z"/>
+      <path d="M6 0v-8h14v5m-8-5v-9" stroke="var(--structure, #759de9)" stroke-width="1.4"/>
+    </g>
+    <g id="tower">
+      <path d="M0 170V15h6V8h6V1h16v7h6v7h6v155" fill="url(#blue)"/>
+      <path d="M28 1v8h6v7h6v154H26V1Z" fill="var(--shadow, #739ae5)"/>
+      <path d="M3 18h20v152H3Z" fill="url(#ribs)"/>
+      <path d="M0 26h40M0 60h40M0 94h40M0 128h40" stroke="var(--structure, #628fe2)" stroke-width="2"/>
+      <path d="M14 0v-12m11 12v-12" stroke="var(--shadow, #739ae5)"/>
+    </g>
+    <g id="palmtree" fill="var(--palms, #5482d5)">
+      <path d="M-2 1Q-9 24-4 47h4Q-7 25 0 1"/>
+      <path d="M0 2Q-11-6-19 4l8-2-2 2Q-5 1 0 4Q-14 4-16 15l5-4v2l7-6-1 3 5-6Q4 7 4 17l3-4-1 4q6-11-5-15 5-2 13 6l-1-3 6 5Q14-3 1 1q7-7 16-7l-6-2 3-1Q3-11 0 0q1-12-8-15l2 4-4-2L0 1Q-8-11-20-7l6 2-1 2Q-7-4 0 2"/>
+    </g>
+    <g id="bridge">
+      <path d="M-102 111 0 7l102 104M-87 111 0 12l87 99M-72 111 0 16l72 95M-57 111 0 21l57 90M-42 111 0 25l42 86M-27 111 0 31l27 80" stroke="var(--bridge, #729ce2)" stroke-width=".9"/>
+      <path d="M-13 134-2 0h4l12 134H8L0 28l-8 106Z" fill="var(--bridge, #608bd9)"/>
+      <path d="M-8 85H8m-14-24H6" stroke="var(--structure, #668fda)" stroke-width="2.5"/>
+    </g>
+    <g id="pinnacle" stroke="var(--outline, #4775cd)" stroke-linejoin="round">
+      <path d="M0 0v11" stroke-width="1.5"/><circle cy="6" r="1.4" fill="var(--stone, #5280d3)"/>
+      <path d="M-10 24Q-12 14 0 9q12 6 10 15" fill="var(--gateway, #b7d2ff)"/>
+      <path d="M0 9q8 6 6 15h4Q12 15 0 9" fill="var(--stone, #709de9)"/>
+      <path d="M-11 24h22v3h-22zm2 3H9v17H-9z" fill="var(--gateway, #c5dcff)"/>
+      <path d="M-7 41V32q2-5 4 0v9m1 0V32q2-5 4 0v9m1 0V32q2-5 4 0v9" fill="var(--stone, #628cda)"/>
+      <path d="M-12 43h24l-3 5H-9z" fill="var(--trim, #dae9ff)"/>
+      <path d="M-10 49h20v86h-20z" fill="var(--gateway, #bed7ff)"/>
+      <path d="M-9 48h4v87h-4zM4 48h6v87H4z" fill="var(--shadow, #8fb4f6)" stroke-width=".65"/>
+      <path d="M-11 60h22m-22 3h22m-22 46h22m-22 3h22m-22 18h22" stroke-width="1.5"/>
+      <path d="M0 74v20m0 23v7" stroke-width="2.4"/>
+    </g>
+    <g id="wing" stroke="var(--outline, #4a77c9)">
+      <path d="M0 10h48v76H0z" fill="var(--gateway, #bed7ff)"/>
+      <path d="M0 10h48v76H0z" fill="url(#stone)"/>
+      <path d="M0 2h48v9H0Z" fill="url(#spires)" stroke="none"/>
+      <path d="M-2 10h52l-3 5H0Z" fill="var(--trim, #dbeaff)"/>
+      <path d="M1 20h45m-45 4h45m-46 13h48m-48 3h48" stroke-width="1.5"/>
+      <path d="M8 36V26m5 10V26m5 10V26m5 10V26m5 10V26m5 10V26m5 10V26" stroke-width="2"/>
+      <path d="M10 86V59q0-8 13-14 13 6 13 14v27" fill="var(--stone, #719de8)"/>
+      <path d="M14 86V61q0-7 12-13 10 5 10 13v25" fill="var(--lights, #a7c4f7)"/>
+    </g>
+  </defs>
+  <g mask="url(#fade)">
+    <g class="night">
+      <circle cx="416" cy="60" r="60" fill="url(#moonlight)"/>
+      <path d="M412 29a32 32 0 1 0 36 40 30 30 0 0 1-36-40Z" fill="#fff1c4"/>
+      <path fill="#d6ebff" d="M309 48l1.6 6.4L317 56l-6.4 1.6L309 64l-1.6-6.4L301 56l6.4-1.6Zm271-20 1.5 5.5L587 35l-5.5 1.5L580 42l-1.5-5.5L573 35l5.5-1.5ZM139 83l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
+      <g fill="#eaf4ff" opacity=".8">
+        <circle cx="184" cy="53" r="1.7"/><circle cx="242" cy="72" r="1.4"/>
+        <circle cx="288" cy="101" r="1.7"/><circle cx="354" cy="31" r="1.2"/>
+        <circle cx="466" cy="26" r="1.6"/><circle cx="525" cy="51" r="1.8"/>
+        <circle cx="631" cy="39" r="1.5"/><circle cx="749" cy="60" r="1.9"/>
+      </g>
+    </g>
+    <circle class="day" cx="424" cy="111" r="63" fill="url(#sun)" opacity=".94"/>
+    <g class="day" fill="#fff" opacity=".76">
+      <path d="M81 112h111q-7-8-24-6-4-11-17-9-22-32-46 3-15-2-24 12"/>
+      <path d="M303 68h107q-3-4-29-5-7-10-21-7-22-31-42 4-10-2-15 8"/>
+      <path d="M523 49h97q-8-7-18-6-17-24-37-3-15-1-17 5Z"/>
+      <path d="M712 88h102q-7-10-26-6-16-27-35-4-12-2-19 6Z"/>
+    </g>
+    <g class="day" stroke="#537bcc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M232 51q6-1 10 5 2-6 10-9m6 25q4 0 7 4 3-6 8-6M209 72q4 0 7 5 1-4 6-6"/>
+      <path d="M459 33q4 0 8 5 3-6 10-8m-27 18q4 0 6 3 2-4 6-4M730 39q5 0 8 5 1-5 6-6"/>
+    </g>
+    <!-- Distant buildings across the bay -->
+    <g fill="var(--horizon, #c6dcff)">
+      <path d="M0 224v-41h20v-19h8v-5h15v25h13v-49h26v59h15v-35h12v-13h25v30h9v-8h29v33h12v-24h8v-12h9v-17h25v29h22v-6h10v-29h16v-12h10v17h15v39h7v-61h23v48h11v-78h25v52h12v-29h29v27h16v-39h16v-7h9v30h18V88h23v89h21v-30h18V98h21v49h27v-36h36V82h9v-9h18v31h14V69h25v100h18V97h36v52h29v-36h12V99h26v76h15v-41h25v90Z"/>
+      <path d="M360 140V92l-13-9-6 9v48M480 90V73h-9v17M268 138v-17h7v17"/>
+    </g>
+    <g opacity=".64">
+      <use xlink:href="#highrise" transform="translate(30 111) scale(.9 .77)"/>
+      <use xlink:href="#highrise" transform="translate(84 138) scale(.9 .56)"/>
+      <use xlink:href="#highrise" transform="translate(266 154) scale(.8 .45)"/>
+      <use xlink:href="#highrise" transform="translate(315 126) scale(.7 .65)"/>
+      <use xlink:href="#highrise" transform="translate(334 145) scale(.9 .5)"/>
+      <use xlink:href="#highrise" transform="translate(395 153) scale(.98 .42)"/>
+      <use xlink:href="#highrise" transform="translate(598 99) scale(.8 .87)"/>
+      <use xlink:href="#highrise" transform="translate(774 100) scale(1 .86)"/>
+    </g>
+    <!-- Bridge deck and cables -->
+    <g opacity=".94">
+      <use xlink:href="#bridge" transform="translate(120 118) scale(.79 .74)"/>
+      <use xlink:href="#bridge" transform="translate(217 92) scale(1.04 .96)"/>
+      <path d="m0 210 120-11 97-2 162 8v6l-162-8-97 1-120 11Z" fill="var(--bridge, #608bd9)"/>
+      <path d="M12 205l108-9 97-2 162 8" stroke="var(--bridge, #6992d6)" stroke-width="1.2"/>
+      <path d="M42 208v14m32-16v16m82-19v19m25-19v19m76-19v19m27-18v18m27-17v17" stroke-width="5" stroke="var(--structure, #82a7ec)"/>
+    </g>
+    <g>
+      <use xlink:href="#tower" transform="translate(672 41) scale(1.02 1.07)"/>
+      <use xlink:href="#highrise" transform="translate(710 91) scale(.9 .91)"/>
+      <use xlink:href="#highrise" transform="translate(633 71) scale(1.1 1.08)"/>
+      <path d="M738 221V126l34-8v103Z" fill="var(--wall, #96bbff)"/>
+      <path d="M738 221V126l34-8v103Z" fill="url(#balcony)"/>
+      <path d="M608 221v-78h34v78zm52 0V123h20v98z" fill="var(--wall, #89b1f3)"/>
+      <path d="M608 221v-78h34v78zm52 0V123h20v98z" fill="url(#facade)"/>
+      <path d="M693 220v-78h30v78zm-322 0v-86h24v86z" fill="var(--wall, #a0c2ff)"/>
+      <path d="M693 220v-78h30v78zm-322 0v-86h24v86z" fill="url(#balcony)"/>
+      <path d="M369 135h28m296 8h30" stroke="var(--structure, #638dd8)" stroke-width="3"/>
+    </g>
+    <!-- Gateway of India -->
+    <g transform="translate(518 72)" stroke="var(--outline, #4b79ca)" stroke-width="1.3" stroke-linejoin="round">
+      <use xlink:href="#wing" x="-101" y="62"/><use xlink:href="#wing" x="54" y="62"/>
+      <path fill="var(--gateway, #bad4ff)" d="M-47 147V32h94v115h-13V98Q34 76 0 63q-34 13-34 35v49Z"/>
+      <path fill="url(#stone)" d="M-47 147V32h94v115h-13V98Q34 76 0 63q-34 13-34 35v49Z"/>
+      <path d="M-37 146V97q0-24 37-38 37 14 37 38v49" stroke-width="2"/>
+      <path d="M-33 146V98q0-22 33-34 32 12 33 34v48Z" fill="var(--stone, #709ae4)"/>
+      <path d="M-23 146V99q-1-18 27-31 28 11 29 31v47Z" fill="var(--horizon, #c7dfff)"/>
+      <path d="M-24 146v-25l14-4 6 4 16-9 10 6 10-2v30Z" fill="var(--shadow, #92b7f2)" stroke="none"/>
+      <path d="M-47 28h94v8h-94Z" fill="url(#spires)" stroke="none"/>
+      <path fill="var(--trim, #deebff)" d="M-50 35H50l-2 5h-96Zm1 13h98v5h-98Z"/>
+      <path d="M-47 44h94m-93 13h92" stroke-width="1.8"/>
+      <path d="M-43 103h9m68 0h10m-88 31h10m68 0h10" stroke-width="3"/>
+      <circle cx="-31" cy="68" r="4" fill="var(--stone, #8eb1ee)"/><circle cx="31" cy="68" r="4" fill="var(--stone, #8eb1ee)"/>
+      <use xlink:href="#pinnacle" transform="translate(-103 35) scale(.74 .83)"/>
+      <use xlink:href="#pinnacle" transform="translate(103 35) scale(.74 .83)"/>
+      <use xlink:href="#pinnacle" x="-50" y="11"/><use xlink:href="#pinnacle" x="50" y="11"/>
+      <path d="M-122 145h244v6h-244Z" fill="var(--shadow, #8fb0ed)"/>
+    </g>
+    <g>
+      <path fill="var(--shrubs, #7ba3ed)" d="M285 221q8-11 23-9 11-17 31-8 15-19 28-5 13-9 26 2 24-10 40 20Zm324-1q12-20 24-13 9-18 21-16 14-19 30-1 12-6 26 9 3-5 16-6 25-24 36 0 12-9 23 8 21-9 36 19Z"/>
+      <use xlink:href="#palmtree" transform="translate(364 176) scale(.95)"/>
+      <use xlink:href="#palmtree" transform="translate(393 158) scale(-1.34 1.34)"/>
+      <use xlink:href="#palmtree" transform="translate(641 153) scale(1.48)"/>
+      <use xlink:href="#palmtree" transform="translate(671 169) scale(-1.1 1.1)"/>
+      <use xlink:href="#palmtree" transform="translate(732 166) scale(1.18)"/>
+      <use xlink:href="#palmtree" transform="translate(770 173) scale(-1 1)"/>
+    </g>
+    <path d="M0 220h840v20H0Z" fill="var(--sea, #bad6fe)"/>
+    <path d="M0 221h840m-774 6h82m46-1h160m30 4h103m-19-4h166m20 1h65m-437 6h114m109 3h108" stroke="var(--reflection, #79a2ea)" stroke-width="2"/>
+  </g>
+</svg>
